@@ -1,0 +1,4 @@
+interface:
+  display_name: "공고별 지원 문서"
+  short_description: "공고별 경험 선별과 근거 대조, 한국어 자기소개서 작성과 검토"
+  default_prompt: "$career-resume-ko 로 이 공고에 맞춘 자기소개서와 검토 자료를 준비해 줘."
